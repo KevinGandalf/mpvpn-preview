@@ -141,6 +141,7 @@ td:first-child{width:auto}
 <span class="b">OpenWrt</span>
 <span class="b"><span data-l="en">Windows (Lite, preview)</span><span data-l="de">Windows (Lite, Vorabversion)</span></span>
 <span class="b"><span data-l="en">Enigma2 (prototype)</span><span data-l="de">Enigma2 (Prototyp)</span></span>
+<span class="b"><span data-l="en">Fire TV (prototype)</span><span data-l="de">Fire TV (Prototyp)</span></span>
 <span class="b"><span data-l="en">Signed &amp; reproducible</span><span data-l="de">Signiert &amp; reproduzierbar</span></span>
 <span class="b"><span data-l="en">Free &amp; open source (GPL-3.0)</span><span data-l="de">Frei &amp; Open Source (GPL-3.0)</span></span>
 </div>
@@ -176,6 +177,7 @@ td:first-child{width:auto}
 <tr><td><strong><a href="https://openwrt.mpvpn.dev/">openwrt.mpvpn.dev</a></strong></td><td><span data-l="en">signed package feed for OpenWrt 25.12 and 24.10 – <a href="#openwrt">requirements</a></span><span data-l="de">signierte Paketquelle für OpenWrt 25.12 und 24.10 – <a href="#openwrt">Voraussetzungen</a></span></td></tr>
 <tr><td><strong><a href="#windows">MPVPN Lite</a></strong></td><td><span data-l="en">installer for one Windows PC, preview</span><span data-l="de">Installer für einen Windows-PC, Vorabversion</span></td></tr>
 <tr><td><strong><a href="https://e2.mpvpn.dev/">e2.mpvpn.dev</a></strong></td><td><span data-l="en">plugin for Enigma2 receivers, prototype</span><span data-l="de">Plugin für Enigma2-Receiver, Prototyp</span></td></tr>
+<tr><td><strong><a href="https://firetv.mpvpn.dev/">firetv.mpvpn.dev</a></strong></td><td><span data-l="en">app for Fire TV and Android TV, prototype</span><span data-l="de">App für Fire TV und Android TV, Prototyp</span></td></tr>
 <tr><td><strong>mpvpn-obfs</strong> </td><td><span data-l="en">Mac/Linux client for obfuscation</span><span data-l="de">Mac-/Linux-Client für die Tarnung</span></td></tr>
 <tr><td><strong>SHA256SUMS, <span data-l="en">signatures</span><span data-l="de">Signaturen</span>, SBOM</strong></td><td><span data-l="en">verify before use</span><span data-l="de">vor der Nutzung prüfen</span></td></tr>
 </table>
@@ -324,6 +326,17 @@ td:first-child{width:auto}
 </table>
 <div class="cta"><a class="coming" href="https://e2.mpvpn.dev/"><span data-l="en">Install on a receiver</span><span data-l="de">Auf dem Receiver installieren</span></a></div>
 
+<h2 id="firetv"><span data-l="en">MPVPN for Fire TV and Android TV (prototype)</span><span data-l="de">MPVPN für Fire TV und Android TV (Prototyp)</span></h2>
+<p data-l="en">One button on the TV, everything else on your phone. The app sends the traffic of the TV device through one WireGuard tunnel or several at once. It protects only this device, not others in the network.</p><p data-l="de">Ein Knopf am Fernseher, alles andere am Handy. Die App leitet den Verkehr des TV-Geräts durch einen oder mehrere WireGuard-Tunnel gleichzeitig. Geschützt ist nur dieses Gerät, nicht andere im Netz.</p>
+<table>
+<tr><td><strong><span data-l="en">System</span><span data-l="de">System</span></strong></td><td><span data-l="en">Fire TV with Fire OS, Google TV and Android TV from Android 5.1. Not for new Fire TV sticks with Vega OS, for example the Fire TV Stick 4K Select.</span><span data-l="de">Fire TV mit Fire OS, Google TV und Android TV ab Android 5.1. Nicht für neue Fire TV Sticks mit Vega OS, zum Beispiel den Fire TV Stick 4K Select.</span></td></tr>
+<tr><td><strong><span data-l="en">Tunnels</span><span data-l="de">Tunnel</span></strong></td><td><span data-l="en">up to 10 WireGuard files; if one fails, the others take over</span><span data-l="de">bis zu 10 WireGuard-Dateien; fällt einer aus, übernehmen die anderen</span></td></tr>
+<tr><td><strong><span data-l="en">Protection</span><span data-l="de">Schutz</span></strong></td><td><span data-l="en">kill switch as long as the app is running. If Android ends the app, the block ends too.</span><span data-l="de">Kill-Switch, solange die App läuft. Beendet Android die App, endet auch die Sperre.</span></td></tr>
+<tr><td><strong><span data-l="en">Also included</span><span data-l="de">Außerdem</span></strong></td><td><span data-l="en">apps without VPN, rules for services and domains, ad blocker, speed test</span><span data-l="de">Apps ohne VPN, Regeln für Dienste und Domains, Werbeblocker, Tempomessung</span></td></tr>
+<tr><td><strong><span data-l="en">Test status</span><span data-l="de">Teststand</span></strong></td><td><span data-l="en">tested in the emulator with Android 9 and 14, not yet on a real device; speed not measured yet. The interface is in German for now.</span><span data-l="de">im Emulator mit Android 9 und 14 getestet, noch nicht auf einem echten Gerät; Tempo noch nicht gemessen</span></td></tr>
+</table>
+<div class="cta"><a class="coming" href="https://firetv.mpvpn.dev/"><span data-l="en">Install on the TV</span><span data-l="de">Auf dem Fernseher installieren</span></a></div>
+
 <h2 id="community">Community</h2>
 <div class="discord">
 <a href="https://discord.gg/AWUYujqysC"><img src="docs/discord-qr.png" width="180" height="180" alt="QR code: MPVPN on Discord"></a>
@@ -359,6 +372,7 @@ td:first-child{width:auto}
 <tr><td>OpenWrt 25.12, 24.10</td><td><span data-l="en">own package for aarch64 and x86-64, not yet tested on real hardware – <a href="#openwrt">details</a></span><span data-l="de">eigenes Paket für aarch64 und x86-64, noch nicht auf echter Hardware getestet – <a href="#openwrt">Details</a></span></td></tr>
 <tr><td>Windows 10, 11</td><td><span data-l="en">MPVPN Lite, for this one PC only, preview – <a href="#windows">details</a></span><span data-l="de">MPVPN Lite, nur für diesen einen PC, Vorabversion – <a href="#windows">Details</a></span></td></tr>
 <tr><td><span data-l="en">Enigma2 receivers</span><span data-l="de">Enigma2-Receiver</span></td><td><span data-l="en">plugin, for this one receiver only, prototype – <a href="#enigma2">details</a></span><span data-l="de">Plugin, nur für diesen einen Receiver, Prototyp – <a href="#enigma2">Details</a></span></td></tr>
+<tr><td>Fire TV, Android TV</td><td><span data-l="en">app, for this one device only, prototype – <a href="#firetv">details</a></span><span data-l="de">App, nur für dieses eine Gerät, Prototyp – <a href="#firetv">Details</a></span></td></tr>
 <tr><td><span data-l="en">Requirements</span><span data-l="de">Voraussetzungen</span></td><td><span data-l="en">x86-64, 2 CPU cores, 1 GB RAM (RAM-disk image: 2 GB; OpenWrt: see above); Linux: /dev/net/tun, nftables, iproute2</span><span data-l="de">x86-64, 2 CPU-Kerne, 1 GB RAM (RAM-Disk-Image: 2 GB; OpenWrt: siehe oben); Linux: /dev/net/tun, nftables, iproute2</span></td></tr>
 </table>
 
