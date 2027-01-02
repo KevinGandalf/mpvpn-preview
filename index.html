@@ -47,6 +47,9 @@ code{font:.85em ui-monospace,SFMono-Regular,Menlo,monospace;background:#0b1220;b
 .card{background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:1.1rem}
 .card h5{color:#fff;font-size:1rem;margin-bottom:.4rem}
 .card p{font-size:.85rem;margin:0}
+.discord{display:flex;align-items:center;gap:2rem}
+.discord a:first-child{flex:none}
+.discord img{display:block;border-radius:12px}
 .cta{margin-top:1.5rem;text-align:center}
 /* Architecture */
 .arch{background:#05080d;border:1px solid #1e293b;border-radius:16px;padding:1.5rem 1.25rem}
@@ -95,6 +98,7 @@ html.de .prov td[data-de]::before{content:attr(data-de)}
 .cards{grid-template-columns:1fr}
 h2{font-size:1.4rem}
 .whypro{padding:1.25rem}
+.discord{flex-direction:column;text-align:center}
 td:first-child{width:auto}
 .row{flex-direction:column}.cont{display:none}.r2{margin-top:0}
 .ar{width:2px;height:16px}
@@ -142,6 +146,7 @@ td:first-child{width:auto}
 <a class="coming" href="https://github.com/KevinGandalf/mpvpn-release/releases/latest">Download</a>
 <a class="btn" href="https://github.com/KevinGandalf/mpvpn-release"><span data-l="en">Source code</span><span data-l="de">Quellcode</span></a>
 <a class="btn" href="https://github.com/KevinGandalf/mpvpn-release/blob/main/docs/anleitung/installation.md"><span data-l="en">Installation guide</span><span data-l="de">Installationsanleitung</span></a>
+<a class="btn" href="https://discord.gg/DH3yy8mgu">Discord</a>
 <p style="font-size:.75rem;color:#64748b;margin-top:1.5rem"><span data-l="en">¹ Post-quantum depends on the provider – see below.</span><span data-l="de">¹ Post-Quanten hängt vom Anbieter ab – siehe unten.</span></p>
 </section>
 
@@ -306,6 +311,15 @@ td:first-child{width:auto}
 </table>
 <div class="cta"><a class="coming" href="https://github.com/KevinGandalf/mpvpn-release/releases/tag/windows-lite"><span data-l="en">Download for Windows</span><span data-l="de">Für Windows laden</span></a> <a class="btn" data-l="en" href="https://github.com/KevinGandalf/mpvpn-release/blob/main/docs/anleitung/windows-lite-en.md">Windows guide</a><a class="btn" data-l="de" href="https://github.com/KevinGandalf/mpvpn-release/blob/main/docs/anleitung/windows-lite.md">Windows-Anleitung</a></div>
 
+<h2 id="community">Community</h2>
+<div class="discord">
+<a href="https://discord.gg/DH3yy8mgu"><img src="docs/discord-qr.png" width="180" height="180" alt="QR code: MPVPN on Discord"></a>
+<div>
+<p data-l="en">Questions, help and news about MPVPN: join us on Discord. Click the button or scan the QR code with your phone.</p><p data-l="de">Fragen, Hilfe und Neuigkeiten zu MPVPN: Komm zu uns auf Discord. Klick auf den Knopf oder scanne den QR-Code mit dem Handy.</p>
+<a class="coming" href="https://discord.gg/DH3yy8mgu"><span data-l="en">Join the Discord</span><span data-l="de">Zum Discord</span></a>
+</div>
+</div>
+
 <h2 id="license"><span data-l="en">License and trust</span><span data-l="de">Lizenz und Vertrauen</span></h2>
 <table>
 <tr><td><strong>GPL-3.0</strong></td><td><span data-l="en">Use, study, change and share MPVPN freely. Whoever distributes a modified version must publish its source under the same license.</span><span data-l="de">MPVPN frei nutzen, untersuchen, ändern und weitergeben. Wer eine veränderte Fassung weitergibt, muss deren Quellcode unter derselben Lizenz offenlegen.</span></td></tr>
@@ -341,7 +355,7 @@ td:first-child{width:auto}
 
 <footer>
 <p>MPVPN &bull; <span data-l="en">Free software under the GNU GPL v3.0</span><span data-l="de">Freie Software unter der GNU GPL v3.0</span> &bull; <span data-l="en">Self-hosted. Multipath. Privacy-first.</span><span data-l="de">Selbst betrieben. Multipath. Privatsphäre zuerst.</span></p>
-<p style="margin-top:.5rem"><a href="https://mpvpn.dev">mpvpn.dev</a> &bull; <a href="https://github.com/KevinGandalf/mpvpn-release"><span data-l="en">Source code</span><span data-l="de">Quellcode</span></a> &bull; <a href="https://github.com/KevinGandalf/mpvpn-release/releases">Releases</a> &bull; <a href="https://openwrt.mpvpn.dev/">OpenWrt</a> &bull; <a href="https://github.com/KevinGandalf/mpvpn-release/blob/main/LICENSE">GPL-3.0</a></p>
+<p style="margin-top:.5rem"><a href="https://mpvpn.dev">mpvpn.dev</a> &bull; <a href="https://github.com/KevinGandalf/mpvpn-release"><span data-l="en">Source code</span><span data-l="de">Quellcode</span></a> &bull; <a href="https://github.com/KevinGandalf/mpvpn-release/releases">Releases</a> &bull; <a href="https://openwrt.mpvpn.dev/">OpenWrt</a> &bull; <a href="https://discord.gg/DH3yy8mgu">Discord</a> &bull; <a href="https://github.com/KevinGandalf/mpvpn-release/blob/main/LICENSE">GPL-3.0</a></p>
 </footer>
 
 </body>
