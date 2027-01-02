@@ -140,6 +140,7 @@ td:first-child{width:auto}
 <span class="b"><span data-l="en">RAM-only appliance</span><span data-l="de">Reine RAM-Appliance</span></span>
 <span class="b">OpenWrt</span>
 <span class="b"><span data-l="en">Windows (Lite, preview)</span><span data-l="de">Windows (Lite, Vorabversion)</span></span>
+<span class="b"><span data-l="en">Enigma2 (prototype)</span><span data-l="de">Enigma2 (Prototyp)</span></span>
 <span class="b"><span data-l="en">Signed &amp; reproducible</span><span data-l="de">Signiert &amp; reproduzierbar</span></span>
 <span class="b"><span data-l="en">Free &amp; open source (GPL-3.0)</span><span data-l="de">Frei &amp; Open Source (GPL-3.0)</span></span>
 </div>
@@ -174,6 +175,7 @@ td:first-child{width:auto}
 <tr><td><strong>mpvpn-pro-linux-amd64</strong></td><td><span data-l="en">normal installation (Alpine, Debian, Ubuntu, Alma/Rocky)</span><span data-l="de">normale Installation (Alpine, Debian, Ubuntu, Alma/Rocky)</span></td></tr>
 <tr><td><strong><a href="https://openwrt.mpvpn.dev/">openwrt.mpvpn.dev</a></strong></td><td><span data-l="en">signed package feed for OpenWrt 25.12 and 24.10 – <a href="#openwrt">requirements</a></span><span data-l="de">signierte Paketquelle für OpenWrt 25.12 und 24.10 – <a href="#openwrt">Voraussetzungen</a></span></td></tr>
 <tr><td><strong><a href="#windows">MPVPN Lite</a></strong></td><td><span data-l="en">installer for one Windows PC, preview</span><span data-l="de">Installer für einen Windows-PC, Vorabversion</span></td></tr>
+<tr><td><strong><a href="https://e2.mpvpn.dev/">e2.mpvpn.dev</a></strong></td><td><span data-l="en">plugin for Enigma2 receivers, prototype</span><span data-l="de">Plugin für Enigma2-Receiver, Prototyp</span></td></tr>
 <tr><td><strong>mpvpn-obfs</strong> </td><td><span data-l="en">Mac/Linux client for obfuscation</span><span data-l="de">Mac-/Linux-Client für die Tarnung</span></td></tr>
 <tr><td><strong>SHA256SUMS, <span data-l="en">signatures</span><span data-l="de">Signaturen</span>, SBOM</strong></td><td><span data-l="en">verify before use</span><span data-l="de">vor der Nutzung prüfen</span></td></tr>
 </table>
@@ -311,6 +313,17 @@ td:first-child{width:auto}
 </table>
 <div class="cta"><a class="coming" href="https://github.com/KevinGandalf/mpvpn-release/releases/tag/windows-lite"><span data-l="en">Download for Windows</span><span data-l="de">Für Windows laden</span></a> <a class="btn" data-l="en" href="https://github.com/KevinGandalf/mpvpn-release/blob/main/docs/anleitung/windows-lite-en.md">Windows guide</a><a class="btn" data-l="de" href="https://github.com/KevinGandalf/mpvpn-release/blob/main/docs/anleitung/windows-lite.md">Windows-Anleitung</a></div>
 
+<h2 id="enigma2"><span data-l="en">MPVPN for Enigma2 receivers (prototype)</span><span data-l="de">MPVPN für Enigma2-Receiver (Prototyp)</span></h2>
+<p data-l="en">A plugin for Linux receivers with openATV and similar images. It sends the internet traffic of the receiver through several VPN tunnels at once. It protects only the receiver, not other devices in the network.</p><p data-l="de">Ein Plugin für Linux-Receiver mit openATV und ähnlichen Images. Es leitet den Internetverkehr des Receivers über mehrere VPN-Tunnel gleichzeitig. Geschützt ist nur der Receiver, nicht andere Geräte im Netz.</p>
+<table>
+<tr><td><strong><span data-l="en">System</span><span data-l="de">System</span></strong></td><td><span data-l="en">Enigma2 image with Python 3, packages for ARM, MIPS and 64-bit ARM, about 17 MB of space</span><span data-l="de">Enigma2-Image mit Python 3, Pakete für ARM, MIPS und 64-Bit-ARM, etwa 17 MB Platz</span></td></tr>
+<tr><td><strong><span data-l="en">Tunnels</span><span data-l="de">Tunnel</span></strong></td><td><span data-l="en">up to 10 WireGuard, AmneziaWG or OpenVPN files, mixed; if one fails, the others take over</span><span data-l="de">bis zu 10 WireGuard-, AmneziaWG- oder OpenVPN-Dateien, auch gemischt; fällt einer aus, übernehmen die anderen</span></td></tr>
+<tr><td><strong><span data-l="en">Protection</span><span data-l="de">Schutz</span></strong></td><td><span data-l="en">kill switch that also holds after a crash and while booting, DNS through the tunnels, leak test</span><span data-l="de">Kill-Switch, der auch nach einem Absturz und beim Hochfahren hält, DNS durch die Tunnel, Leak-Test</span></td></tr>
+<tr><td><strong><span data-l="en">Also included</span><span data-l="de">Außerdem</span></strong></td><td><span data-l="en">split tunneling, ad blocker, setup by phone with a QR code</span><span data-l="de">Split-Tunneling, Werbeblocker, Einrichten am Handy per QR-Code</span></td></tr>
+<tr><td><strong><span data-l="en">Test status</span><span data-l="de">Teststand</span></strong></td><td><span data-l="en">tested in simulated networks and on emulated ARM and MIPS processors, not yet on a real receiver. The interface is in German for now.</span><span data-l="de">in simulierten Netzen und auf emulierten ARM- und MIPS-Prozessoren getestet, noch auf keinem echten Receiver</span></td></tr>
+</table>
+<div class="cta"><a class="coming" href="https://e2.mpvpn.dev/"><span data-l="en">Install on a receiver</span><span data-l="de">Auf dem Receiver installieren</span></a></div>
+
 <h2 id="community">Community</h2>
 <div class="discord">
 <a href="https://discord.gg/AWUYujqysC"><img src="docs/discord-qr.png" width="180" height="180" alt="QR code: MPVPN on Discord"></a>
@@ -345,6 +358,7 @@ td:first-child{width:auto}
 <tr><td>Debian 13, Ubuntu 24.04, Alma/Rocky 10</td><td><span data-l="en">tested, mpvpn-hostcheck adjusts the host</span><span data-l="de">getestet, mpvpn-hostcheck passt den Host an</span></td></tr>
 <tr><td>OpenWrt 25.12, 24.10</td><td><span data-l="en">own package for aarch64 and x86-64, not yet tested on real hardware – <a href="#openwrt">details</a></span><span data-l="de">eigenes Paket für aarch64 und x86-64, noch nicht auf echter Hardware getestet – <a href="#openwrt">Details</a></span></td></tr>
 <tr><td>Windows 10, 11</td><td><span data-l="en">MPVPN Lite, for this one PC only, preview – <a href="#windows">details</a></span><span data-l="de">MPVPN Lite, nur für diesen einen PC, Vorabversion – <a href="#windows">Details</a></span></td></tr>
+<tr><td><span data-l="en">Enigma2 receivers</span><span data-l="de">Enigma2-Receiver</span></td><td><span data-l="en">plugin, for this one receiver only, prototype – <a href="#enigma2">details</a></span><span data-l="de">Plugin, nur für diesen einen Receiver, Prototyp – <a href="#enigma2">Details</a></span></td></tr>
 <tr><td><span data-l="en">Requirements</span><span data-l="de">Voraussetzungen</span></td><td><span data-l="en">x86-64, 2 CPU cores, 1 GB RAM (RAM-disk image: 2 GB; OpenWrt: see above); Linux: /dev/net/tun, nftables, iproute2</span><span data-l="de">x86-64, 2 CPU-Kerne, 1 GB RAM (RAM-Disk-Image: 2 GB; OpenWrt: siehe oben); Linux: /dev/net/tun, nftables, iproute2</span></td></tr>
 </table>
 
