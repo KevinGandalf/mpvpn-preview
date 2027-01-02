@@ -1,5 +1,7 @@
 # mpvpn.dev
 
+[![Discord](https://img.shields.io/badge/Discord-MPVPN_Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/AWUYujqysC)
+
 Website of [MPVPN](https://github.com/KevinGandalf/mpvpn-release) – the multi-path VPN gateway,
 free software under the GNU GPL v3.0.
 
